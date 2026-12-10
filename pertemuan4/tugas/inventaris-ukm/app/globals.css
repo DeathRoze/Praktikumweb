@@ -1,0 +1,8 @@
+body{margin:0;font-family:Arial,sans-serif;background:#faf8f5;color:#1c1917}
+nav{background:#fff;padding:16px 32px;border-bottom:1px solid #ddd}
+nav a{margin-right:20px;font-weight:bold;color:#14532d}
+main{max-width:820px;margin:auto;padding:20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px;margin-top:16px}
+article{background:#fff;border:1px solid #ddd;border-radius:10px;padding:14px}
+input,select,button{padding:8px;margin:0 6px 6px 0}
+.galat{color:#b91c1c}
