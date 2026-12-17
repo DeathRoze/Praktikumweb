@@ -1,0 +1,7 @@
+# Use this workspace to collaborate
+workspace:
+  id: 9244e310-f21f-493a-807e-38d062ca52fe
+
+localResources:
+  collections:
+    - ../praktikum-web-modul4/postman/KopiKampus API - Modul 4

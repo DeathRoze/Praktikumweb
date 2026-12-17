@@ -1,0 +1,19 @@
+$kind: http-request
+url: "{{baseUrl}}/api/menu"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "nama": "",
+      "harga": 0
+    }
+scripts:
+  - type: afterResponse
+    code: |-
+      pm.test("Status harus 400", function () { pm.response.to.have.status(400); });
+      pm.test("Respon berupa JSON", function () { pm.response.to.be.json; });
+    language: text/javascript
+order: 4000
